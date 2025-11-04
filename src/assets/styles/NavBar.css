@@ -1,0 +1,24 @@
+.div{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #a58176;
+}
+.botonsito {
+    justify-content: end;
+    background-color: #917970 !important;
+    border: none !important;
+    
+}
+.botonsito:hover {
+    background-color: #5D4037 !important;
+    border: none;
+}
+.letra{
+    color: antiquewhite !important;
+  
+}
+.div .boton{
+    margin: 10px;
+}

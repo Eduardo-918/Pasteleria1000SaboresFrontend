@@ -1,0 +1,19 @@
+body {
+    background-color: #FFF5E1 !important;
+}
+
+.div_formulario {
+  background-color: #806056 !important;
+  color: white !important;
+  max-width: 450px !important;        
+  width: 100% !important;            
+  margin: 0 auto !important;         
+  padding: 20px !important;         
+  box-sizing: border-box !important;
+}
+
+.ya_tengo_cuenta{
+  color: #FFF5E1 !important;
+}
+
+

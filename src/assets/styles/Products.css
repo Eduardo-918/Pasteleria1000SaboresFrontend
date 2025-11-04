@@ -1,0 +1,134 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #FFF5E1 !important;
+  margin: 0;
+  padding: 0;
+}
+
+.titulo {
+  color: #5D4037;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', Arial, sans-serif;
+  font-size: clamp(2rem, 4vw, 70px);
+  text-align: center;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+.filtros {
+  margin-top: -0.5rem;
+  margin-bottom: 1rem !important;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.texto-categoria {
+  color: #5D4037;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', Arial, sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.form-select-sm,
+.form-control-sm {
+  font-size: 0.9rem;
+}
+
+.prueba {
+  border: 2px solid #5D4037;
+  border-radius: 10px;
+  background-color: #FFF5E1;
+  margin: 0 auto 1.5rem auto;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.prueba:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.xd {
+  border: none;
+  width: 100%;
+}
+
+.card-img-top {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+.card-title {
+  font-size: 20px;
+  font-weight: bold;
+  min-height: 2.6em;
+  margin: 15px;
+}
+
+.card-text {
+  font-size: 17px;
+  line-height: 1.3;
+  text-align: justify;
+  min-height: 100px;
+  margin: 0 15px;
+}
+
+.card-price {
+  font-size: 17px;
+  font-weight: bold;
+  text-align: right;
+  margin-right: 15px;
+  color: #3e2723;
+}
+
+.botones-derecha {
+  text-align: right;
+  margin-right: 15px;
+}
+
+.botonsito {
+  background-color: #917970;
+  border: none;
+  margin-top: 10px;
+  transition: background-color 0.2s ease;
+}
+
+.botonsito:hover {
+  background-color: #5D4037;
+  border: none;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+@media (max-width: 992px) {
+  .titulo {
+    font-size: 2.2rem;
+  }
+  .texto-categoria {
+    font-size: 18px;
+  }
+  .card-img-top {
+    height: 180px;
+  }
+}
+
+@media (max-width: 576px) {
+  .titulo {
+    font-size: 1.8rem;
+  }
+  .filtros {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .texto-categoria {
+    font-size: 16px;
+  }
+}

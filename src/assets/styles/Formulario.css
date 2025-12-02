@@ -2,18 +2,22 @@ body {
     background-color: #FFF5E1 !important;
 }
 
-.div_formulario {
-  background-color: #806056 !important;
-  color: white !important;
-  max-width: 450px !important;        
-  width: 100% !important;            
-  margin: 0 auto !important;         
-  padding: 20px !important;         
-  box-sizing: border-box !important;
-}
+
 
 .ya_tengo_cuenta{
   color: #FFF5E1 !important;
 }
 
 
+.botonsito {
+  background-color: #917970;
+  color: antiquewhite;
+  padding: 12px 35px;
+  border: none;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.3s;
+}

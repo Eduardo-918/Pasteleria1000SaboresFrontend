@@ -1,15 +1,16 @@
 import { useParams } from "react-router-dom";
-import { products } from "../data/products";
-import "/src/assets/styles/Products.css";
+import { useEffect, useState } from "react";
+import { getProductById } from "../api/producto";
 import { useCart } from "../contexts/CartContext";
-import { useState } from "react";
 
 export const ProductDetail = () => {
   const { id } = useParams<{ id: string }>();
   const pid = Number(id);
-  const product = products.find((p) => p.id === pid);
-  const { addToCar } = useCart();
 
+  const [product, setProduct] = useState<any>(null);
+  const [loading, setLoading] = useState(true);
+
+  const { addToCar } = useCart();
   const [quantity, setQuantity] = useState(1);
 
   const decreaseQuantity = () => {
@@ -20,19 +21,34 @@ export const ProductDetail = () => {
     setQuantity((prev) => (prev < 10 ? prev + 1 : 10));
   };
 
-  const buyNow = () => {
-    console.log("Compra inmediata");
-  };
-
   const goBack = () => {
     window.location.href = "/products";
   };
 
-  if (!product) return <h2>Producto no encontrado</h2>;
+  useEffect(() => {
+    setLoading(true);
+    getProductById(pid)
+      .then((data) => {
+        setProduct({
+          id: data.id,
+          title: data.title,
+          description: data.description,
+          category: data.category,
+          price: data.price,
+          imageSrc: data.imageUrl,
+        });
+      })
+      .catch(console.error)
+      .finally(() => setLoading(false));
+  }, [pid]);
+
+  if (loading) return <h2 className="text-center mt-5">Cargando producto...</h2>;
+  if (!product) return <h2 className="text-center mt-5">Producto no encontrado</h2>;
 
   return (
     <div className="container mb-5 mt-5">
       <div className="row">
+        {/* Imagen */}
         <div className="col-lg-6 mb-4">
           <div className="text-center">
             <img
@@ -41,9 +57,11 @@ export const ProductDetail = () => {
               className="img-fluid rounded shadow"
               style={{
                 maxWidth: "100%",
-                height: "600px",
-                maxHeight: "500px",
+                height: "450px",
                 objectFit: "cover",
+              }}
+              onError={(e) => {
+                e.currentTarget.src = "https://placehold.co/500x500?text=Sin+Imagen";
               }}
             />
           </div>
@@ -60,7 +78,7 @@ export const ProductDetail = () => {
 
             <div className="price-section mb-4">
               <h2 className="text-primary fw-bold d-flex justify-content-end mb-0">
-                ${product.price}
+                ${product.price.toLocaleString("es-CL")}
               </h2>
               <small className="text-muted d-flex justify-content-end">
                 Precio por unidad
@@ -68,20 +86,15 @@ export const ProductDetail = () => {
             </div>
 
             <div className="quantity-section mb-4 d-flex justify-content-end align-items-center">
-              <label
-                htmlFor="cantidad"
-                className="form-label fw-bold me-3"
-              >
+              <label htmlFor="cantidad" className="form-label fw-bold me-3">
                 Cantidad:
               </label>
-              <div className="input-group" style={{ width: "150px" }}>
-                <button
-                  className="btn btn-outline-secondary"
-                  type="button"
-                  onClick={decreaseQuantity}
-                >
+
+              <div className="input-group" style={{ width: "130px" }}>
+                <button className="btn btn-outline-secondary btn-sm" onClick={decreaseQuantity}>
                   -
                 </button>
+
                 <input
                   type="number"
                   className="form-control text-center"
@@ -91,40 +104,32 @@ export const ProductDetail = () => {
                   min="1"
                   max="10"
                 />
-                <button
-                  className="btn btn-outline-secondary"
-                  type="button"
-                  onClick={increaseQuantity}
-                >
+
+                <button className="btn btn-outline-secondary btn-sm" onClick={increaseQuantity}>
                   +
                 </button>
               </div>
             </div>
 
-            {/* Botones */}
-            <div className="d-flex justify-content-between align-items-center">
-              <button
-                className="btn btn-success botonsito btn-lg"
-                onClick={goBack}
-              >
+            <div className="d-flex flex-column gap-3 mt-4">
+              <button className="btn btn-success botonsito btn-sm" onClick={goBack}>
                 <i className="bi bi-arrow-left me-2"></i>Volver
               </button>
 
-              <div className="d-flex gap-3">
+              <div className="d-flex gap-2">
                 <button
-                  className="btn btn-primary botonsito btn-lg"
+                  className="btn btn-primary botonsito btn-sm w-100"
                   onClick={() => addToCar(product, quantity)}
                 >
                   <i className="bi bi-cart-plus me-2"></i>Agregar al carrito
                 </button>
-                <button
-                  className="btn btn-success botonsito btn-lg"
-                  onClick={buyNow}
-                >
+
+                <button className="btn btn-success botonsito btn-sm w-100">
                   <i className="bi bi-credit-card me-2"></i>Comprar ahora
                 </button>
               </div>
             </div>
+
           </div>
         </div>
       </div>

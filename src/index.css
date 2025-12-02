@@ -63,12 +63,12 @@ footer a:visited{
   color: #FFF5E1;
 }
 .botonsito {
-    background-color: #917970;
-    border: none;
+    background-color: #917970 !important;
+    border: none !important;
 }
 .botonsito:hover {
-    background-color: #5D4037;
-    border: none;
+    background-color: #5D4037 !important;
+    border: none !important;
 }
 
 .color{
@@ -325,4 +325,77 @@ footer a:visited{
     font-size: 16px;
     text-align: center; /* más limpio en móvil */
   }
+}
+/* === Página Forbidden centrada === */
+.forbidden-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #FFF5E1;
+  padding: 20px;
+}
+
+/* Tarjeta con blur */
+.forbidden-card {
+  background: rgba(93, 64, 55, 0.4); /* café con transparencia */
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  border-radius: 25px;
+  padding: 40px 50px;
+  max-width: 500px;
+  text-align: center;
+  color: #FFF5E1;
+  border: 2px solid rgba(93, 64, 55, 0.3);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  animation: fadeIn 0.7s ease;
+}
+
+/* Título */
+.forbidden-title {
+  font-size: 45px;
+  font-weight: 800;
+  color: #FFF5E1;
+  margin-bottom: 10px;
+  font-family: 'Trebuchet MS', sans-serif;
+}
+
+/* Texto */
+.forbidden-text {
+  font-size: 20px;
+  font-family: 'Lato', sans-serif;
+  color: #FFF5E1;
+  margin-bottom: 25px;
+}
+
+/* Botón */
+.forbidden-button {
+  background-color: #917970;
+  color: #FFF5E1;
+  padding: 12px 35px;
+  border: none;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.forbidden-button:hover {
+  background-color: #5D4037;
+}
+
+/* Icono */
+.forbidden-icon {
+  font-size: 80px;
+  color: #FFF5E1;
+  margin-bottom: 15px;
+}
+
+/* Animación */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
 }

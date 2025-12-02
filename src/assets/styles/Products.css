@@ -42,6 +42,7 @@ body {
   background-color: #FFF5E1;
   margin: 0 auto 1.5rem auto;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
+  overflow: hidden;
 }
 
 .prueba:hover {
@@ -88,14 +89,24 @@ body {
 .botones-derecha {
   text-align: right;
   margin-right: 15px;
+  align-items: flex-end !important;
+  margin-right: 10px;
+  margin-left: 10px;
 }
 
 .botonsito {
   background-color: #917970;
+  color: antiquewhite;
+  padding: 12px 35px;
   border: none;
-  margin-top: 10px;
-  transition: background-color 0.2s ease;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.3s;
 }
+
 
 .botonsito:hover {
   background-color: #5D4037;

@@ -1,4 +1,3 @@
-import imagenLogo from "../Assets/images/cumpeo.png"
 import '/src/assets/styles/Formulario.css';
 export const Contact = () => {
   return (
@@ -8,7 +7,7 @@ export const Contact = () => {
   {/* Logo y título */}
   <div className="text-center mb-4">
     <img
-      src={imagenLogo}
+      src="http://localhost:8080/uploads/cumpeo.png"
       alt="mil sabores"
       width="120"
       height="120"
@@ -69,7 +68,7 @@ export const Contact = () => {
           </div>
 
           <div className="card-body p-4 text-center">
-            <button type="submit" className="btn btn-success botonsito">
+            <button type="submit" className=" botonsito">
               Enviar
             </button>
           </div>

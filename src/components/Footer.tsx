@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom"
-import imagenLogo from "../assets/images/cumpeo.png"
 
 
 export const Footer = () => {
@@ -9,7 +8,9 @@ export const Footer = () => {
         <div className="container">
             <div className="row">
                 <div className="col-md-4 mb-4 mt-5 letra">
-                    <img src={imagenLogo} alt="Logo Mil Sabores" width="120" className="mb-3"/>
+                    <img src="http://localhost:8080/uploads/cumpeo.png"           className="d-block mx-auto img-fluid"
+ width={180}alt="Cumpleaños" />
+
                     <p>Mil Sabores - Pastelería Online que combina tradición, innovación y un toque dulce para cada ocasión.</p>
                 </div>
                 <div className="col-md-4 mb-4 mt-5 letra">

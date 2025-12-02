@@ -9,6 +9,9 @@ import { Layout } from "./layout/Layout"
 import { Route, Routes } from "react-router-dom"
 import Home from "./pages/Home"
 import { Cart } from "./pages/Cart"
+import Forbidden from "./pages/Forbidden"
+import AdminRoute from "./components/AdminRoute"
+import Admin from "./pages/Admin"
 
 function App() {
 
@@ -16,6 +19,9 @@ function App() {
     <>
     <Routes>
       <Route element={<Layout />}>
+        <Route path="/403" element={<Forbidden/>}/>
+      <Route path="/admin" element={<AdminRoute> <Admin/></AdminRoute>}/>
+      
         <Route path="/" element={<Home/>} />
         <Route path="/products" element={<Products />} />
         <Route path="/contact" element={<Contact />} />
@@ -25,6 +31,8 @@ function App() {
         <Route path="/login" element={<Login />} />
         <Route path="/blog" element={<Blog />} />
         <Route path="/cart" element={<Cart />} />
+        <Route path="/Admin" element={<Admin />} />
+
       </Route>
     </Routes>
     

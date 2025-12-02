@@ -1,0 +1,33 @@
+.botonsito {
+  background-color: #917970 !important;
+  color: antiquewhite !important;
+  padding: 8px !important;
+  border: none !important;
+  font-size: 18px !important;
+  border-radius: 10px !important;
+  cursor: pointer !important;
+  text-decoration: none !important;
+  display: block !important;
+  width: 100% !important;      
+  text-align: center !important; 
+  transition: 0.3s !important;
+}
+
+.botonsito:hover {
+  background-color: #5D4037 !important;
+  border: none !important;
+}
+
+.div_formulario {
+  background-color: #806056 !important;
+  color: white !important;
+  max-width: 475px !important;        
+  width: 100% !important;            
+  margin: 0 auto !important;         
+  padding: 20px !important;         
+  box-sizing: border-box !important;
+}
+
+.ya_tengo_cuenta{
+  color: #FFF5E1 !important;
+}

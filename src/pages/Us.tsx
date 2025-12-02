@@ -1,6 +1,4 @@
-import ImagenPastel from '../assets/images/cheesecake.jpg';
-import ImagenMuse from '../assets/images/mousse-de-chocolate-casera.jpg';
-import ImagenTortaRoja from '../assets/images/torta roja.jpg';
+
 export const Us = () => {
   return (
     <>
@@ -18,7 +16,7 @@ export const Us = () => {
       </p>
     </div>
     <div className="col-12 col-lg-6 text-center">
-      <img src={ImagenPastel} className="img-fluid rounded" alt="Pastel" />
+      <img src="http://localhost:8080/uploads/cheesecake.jpg" className="img-fluid rounded" alt="Pastel" />
     </div>
   </div>
 
@@ -33,7 +31,7 @@ export const Us = () => {
       </p>
     </div>
     <div className="col-12 col-lg-6 text-center">
-      <img src= {ImagenMuse} className="img-fluid rounded" alt="Misión" />
+      <img src="http://localhost:8080/uploads/mousse-de-chocolate-casera.jpg" className="img-fluid rounded" alt="Misión" />
     </div>
   </div>
 
@@ -48,7 +46,7 @@ export const Us = () => {
       </p>
     </div>
     <div className="col-12 col-lg-6 text-center">
-      <img src= {ImagenTortaRoja} className="img-fluid rounded" alt="Visión" />
+      <img src="http://localhost:8080/uploads/torta_roja.jpg" className="img-fluid rounded" alt="Visión" />
     </div>
   </div>
 </div>

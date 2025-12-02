@@ -1,5 +1,3 @@
-import imagenRecordGuinness from "../assets/images/record_guinness.png";
-import imagenMilPasteles from "../assets/images/mil_pasteles.png";
 
 export const Blog = () => {
   return (
@@ -17,10 +15,10 @@ export const Blog = () => {
             el cual fue repartido entre más de 500,000 personas en todo Chile, 
             convirtiendo a la pastelería en un símbolo de celebración y unión nacional.
         </p>
-        <a className="btn btn-primary boton_blog">Leer más</a>
+        <a className="botonsito boton_blog">Leer más</a>
     </div>
     <div>
-        <img src={imagenRecordGuinness} alt="Record Guinness"/>
+        <img src="http://localhost:8080/uploads/cheesecake.jpg" alt="Record Guinness"/>
     </div>
 </div>
 
@@ -34,10 +32,10 @@ export const Blog = () => {
             lo que según registros internos de la empresa, fue un récord nacional de diversidad de productos vendidos en un día, 
             difundiendo así la cultura y creatividad repostera chilena.
         </p>
-        <a href="#" className="btn btn-primary boton_blog">Leer más</a>
+        <a href="#" className="botonsito">Leer más</a>
     </div>
     <div>
-        <img src={imagenMilPasteles} alt="Mil Pasteles"/>
+        <img src="http://localhost:8080/uploads/mil_pasteles.png" alt="Mil Pasteles"/>
     </div>
 </div>
    </main>

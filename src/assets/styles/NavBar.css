@@ -1,24 +1,21 @@
-.div{
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 10px 20px;
-  background-color: #a58176;
+body {
+    background-color: #FFF5E1 !important;
 }
+
+.ya_tengo_cuenta{
+  color: #FFF5E1 !important;
+}
+
+
 .botonsito {
-    justify-content: end;
-    background-color: #917970 !important;
-    border: none !important;
-    
-}
-.botonsito:hover {
-    background-color: #5D4037 !important;
-    border: none;
-}
-.letra{
-    color: antiquewhite !important;
-  
-}
-.div .boton{
-    margin: 10px;
+  background-color: #917970;
+  color: antiquewhite;
+  padding: 12px 35px;
+  border: none;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.3s;
 }
